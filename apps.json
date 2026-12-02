@@ -9,21 +9,21 @@
       "name": "Word Tower · 词塔突围",
       "bundleIdentifier": "com.cettower.defense",
       "developerName": "Word Tower Studio",
-      "version": "1.1.1",
+      "version": "1.2.7",
       "versionDate": "2026-12-02",
-      "versionDescription": "v1.1.1 (v1.1.1-b5)：6,631 词美/英双 IPA 音标、CEFR B1–C1/四六级双轨、FSRS 抗遗忘、手绘莫兰迪水彩植物与词障、设置中心独立音量与语速调节、自动多语言、StoreKit 2 内购与零广告离线体验。",
-      "downloadURL": "https://github.com/dingjc666/word-tower-site/releases/download/v1.1.1-b5/CET-Tower-v1.1.1-b5-Unsigned.ipa",
+      "versionDescription": "v1.2.7 (v1.2.7-b7)：6,631 词美/英双 IPA 音标、CEFR B1–C1/四六级双轨、FSRS 抗遗忘、手绘水彩植物与词障、设置中心独立音量与语速调节、自动多语言、StoreKit 2 付费墙与零广告离线体验。",
+      "downloadURL": "https://github.com/dingjc666/word-tower-site/releases/download/v1.2.7-b7/CET-Tower-v1.2.7-b7-Unsigned.ipa",
       "localizedDescription": "《词塔突围（Word Tower）》—— 360 关水彩塔防英语背词 App，内置 6,631 词离线词库、FSRS 抗遗忘算法与五维考点训练。",
       "iconURL": "https://dingjc666.github.io/word-tower-site/icon.png",
       "tintColor": "#c77d24",
-      "size": 5210104,
+      "size": 9021572,
       "versions": [
         {
-          "version": "1.1.1",
+          "version": "1.2.7",
           "date": "2026-12-02",
-          "localizedDescription": "v1.1.1 (v1.1.1-b5) 最新构建",
-          "downloadURL": "https://github.com/dingjc666/word-tower-site/releases/download/v1.1.1-b5/CET-Tower-v1.1.1-b5-Unsigned.ipa",
-          "size": 5210104
+          "localizedDescription": "v1.2.7 (v1.2.7-b7) 最新构建",
+          "downloadURL": "https://github.com/dingjc666/word-tower-site/releases/download/v1.2.7-b7/CET-Tower-v1.2.7-b7-Unsigned.ipa",
+          "size": 9021572
         }
       ]
     }
